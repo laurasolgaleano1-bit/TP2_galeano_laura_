@@ -1,0 +1,463 @@
+    1  whoami
+    2  who
+    3  id
+    4  w
+    5  last
+    6  uname /a
+    7  uname -a
+    8  cat/proc/cpuinfo
+    9  cat/proc/meminfo
+   10  cat /proc/partitions
+   11  cat /proc/cpuinfo
+   12  cat /proc/meminfo
+   13  free -h
+   14  df -h
+   15  lsb_release -a
+   16  lsblk
+   17  lscpu
+   18  ps aux
+   19  top
+   20  history
+   21  exit
+   22  whoami
+   23  pwd
+   24  ls -l
+   25  cd clase4
+   26  pwd
+   27  ls -l
+   28  mkdir facturas pedidos
+   29  ls -l
+   30  tree
+   31  mkdir -p clientes/{facturas,pedidos}
+   32  tree
+   33  mkdir -p {clientes,proveedores}/{facturas, pedidos}
+   34  tree
+   35  mkdir -p contactos/{clientes,proveedores}/{facturas,pedidos}
+   36  tree
+   37  mkdir -p apellido_1/contactos/{clientes,proveedores}/{facturas,pedidos}
+   38  tree
+   39  mkdir -p galeano_2/{mama/hijos{1..3},papa/{hijo{1..3},ahijado}}
+   40  tree
+   41  id
+   42  who
+   43  w
+   44  last
+   45  cat /etc/passwd
+   46  grep -i osboxes /etc/passwd
+   47  cat /etc/shadow
+   48  sudo cat /etc/shadow
+   49  sudo grep -i osboxes /etc/shadow
+   50  cat /etc/group
+   51  sudo su
+   52  groupadd Alumnos
+   53  sudo groupadd Alumnos
+   54  grep -i Alumnos /etc/group
+   55  sudo userudd -m -s /bin/bash -c suario pepe -G Alumnos pepe
+   56  sudo userudd -m -s /bin/bash -c "usuario pepe" -G Alumnos pepe
+   57  sudo useradd -m -s /bin/bash -c "usuario pepe" -G Alumnos pepe
+   58  ls -l
+   59  ls -l /home
+   60  sudo passwd pepe
+   61  su - pepe
+   62  sudo usermod -aG sudo pepe
+   63  cd ..
+   64  pwd
+   65  ls -l
+   66  mkdir repogit
+   67  cd repogit
+   68  ls -l
+   69  pwd
+   70  git clone git@github.com:laurasolgaleano1-bit/TP1_AySO_Galeano_Laura.git
+   71  sudo apt install git
+   72  ls -l
+   73  git clone git@github.com:laurasolgaleano1-bit/TP1_AySO_Galeano_Laura.git
+   74  ls -l
+   75  cat .ssh/id_ed25519.pub
+   76  git clone https:github.com/upszot/UTN-FRA_SO_Vagrant.git
+   77  ssh-keygen -t ed25519
+   78  ls -l
+   79  ls -la
+   80  ssh-keygen -t ed25519
+   81  ls -l
+   82  ls -la
+   83  pwd
+   84  cd .ssh
+   85  ls -la
+   86  .ssh
+   87  pwd
+   88  cd .ssh
+   89  pwd
+   90  ls -l
+   91  cat id_ed25519.pub
+   92  ls -l /home
+   93  cd /home/pepe
+   94  ls -l /home/pepe
+   95  su - pepe
+   96  pwd
+   97  chown osboxes:osboxes /home/pepe/texto_pepe.txt
+   98  sudo chown osboxes:osboxes /home/pepe/texto_pepe.txt
+   99  sudo ls -l /home/pepe
+  100  pdw
+  101  pwd
+  102  ls -l
+  103  mkdir clase5
+  104  ls -
+  105  ls -l
+  106  cd calse5
+  107  cd clase5
+  108  ls -l
+  109  touch practica1.txt
+  110  touch practica2.txt
+  111  ls- l
+  112  ls -l
+  113  chmod 600 practica1.txt
+  114  ls -l
+  115  chmod 444 practica2.txt
+  116  ls -l
+  117  echo "nueva linea" >>practica2.txt
+  118  chmod 644 practica2.txt
+  119  ls -l
+  120  echo "nueva linea" >>practica2.txt
+  121  cat practica2.txt
+  122  cd..
+  123  cd ..
+  124  ls -l
+  125  chmod -R 777 clase5/
+  126  ls -l
+  127  cd clase5
+  128  ls -l
+  129  cd ..
+  130  ls -l
+  131  chmod 775 -R clase5/
+  132  ls -l
+  133  pwd
+  134  mkdir clase6
+  135  ls -l
+  136  cd clase6
+  137  ls -l
+  138  pwd
+  139  echo pwd
+  140  echo pwd > script1
+  141  ls -l
+  142  cat script1 
+  143  bash script1 
+  144  echo whoami >> script1
+  145  cat script1 
+  146  bash script1 
+  147  vim script2.sh
+  148  sudo apt update
+  149  vim script2.sh
+  150  sudo ap update
+  151  sudo apt install vim
+  152  vim script2.sh
+  153  cat script2.sh
+  154  ./script2.sh
+  155  ls -l
+  156  chmod 764 script2.sh/
+  157  ls -l
+  158  chmod 764 script2.sh
+  159  ls -l
+  160  vim script3.sh
+  161  chmod 764 script3.sh
+  162  ls -l
+  163  ./script3.sh
+  164  ls -l
+  165  cd dir
+  166  cd dir1
+  167  cd ..
+  168  ls -l
+  169  cat script2.sh
+  170  exit
+  171  ls -l
+  172  pwd
+  173  cd
+  174  mkdir repogit
+  175  ls -l
+  176  cd
+  177  ls -l
+  178  cd repogit
+  179  git clone git@github.com:laurasolgaleano1-bit/TP1_AySO_Galeano_Laura.git
+  180  cd
+  181  ssh-keygen -t ed25519
+  182  cat $HOME/.ssh/*pub
+  183  git clone git@github.com:laurasolgaleano1-bit/TP1_AySO_Galeano_Laura.git
+  184  cd repogit
+  185  git clone git@github.com:laurasolgaleano1-bit/TP1_AySO_Galeano_Laura.git
+  186  cd TP1_AySO_Galeano_Laura/
+  187  pwd
+  188  ls -l
+  189  cat /etc/os-release
+  190  man grep
+  191  grep HOME_URL /etc/os-release
+  192  grep home_url /etc/os-release
+  193  grep -i Home_Url /etc/os-release
+  194  grep -i Home_Url /etc/os-release > datos_url.txt
+  195  ls -l
+  196  cat datos_url.txt 
+  197  whoami
+  198  echo Usuario=$(whoami) > datos_usuario.txt
+  199  ls -l
+  200  cat datos_usuario.txt
+  201  git add .
+  202  git config --global user.email laurasolgaleano1@gmail.com
+  203  git config --global user.name laurasolgaleano1-bit
+  204  git commit -m "ADD: agregado 1er ejercicio sobre datos_usuarios.txt
+  205  q
+  206  history
+  207  cd repogit
+  208  cd TP1_AySO_Galeano_Laura/
+  209  git commit -m "ADD: agregado 1er ejercicio sobre datos_usuarios.txt"
+  210  git status
+  211  git push
+  212  grep "model name" /proc/cpuinfo | head -n1 >> datos_usuarios.txt
+  213  ls -l
+  214  cat datos_usuarios.txt
+  215  git add .
+  216  git config --global user.email laurasolgaleano1@gmail.com
+  217  git config --global user.name laurasolgaleano1-bit
+  218  git commit -m "ADD: feat: añadiendo informacion de cpu"
+  219  git status
+  220  git push
+  221  cat <<EOF>> README.md
+  222  Alumno:Laura
+  223  Division: 211
+  224  cat <<EOF>> README.md
+  225  Alumno:Laura
+  226  Division: 211
+  227  turno: Tarde
+  228  EOF
+  229  git add README.md datos_usuarios.txt
+  230  git commit -m "ADD: Añadiendo Readme y datos de usuario"
+  231  git push
+  232  mkdir -p {materia1,materia2}/uni{1..3}
+  233  tree
+  234  rm -r script_dir.sh 
+  235  ls -l
+  236  cat <<EOF> script_dir.sh
+  237  #!/bin/bash
+  238  mkdir -p {materia1,materia2}/uni{1..3}
+  239  EOF
+  240  ls -l
+  241  cat script_dir.sh 
+  242  chmod 755 script_dir.sh 
+  243  ls -l
+  244  ./script_dir.sh 
+  245  git add .
+  246  git commit -m "ADD: Añadiendo script"
+  247  git push
+  248  history -a
+  249  cp ~/.bash_history ./Historial_comandos_Galeano.txt
+  250  ls -l
+  251  cat Historial_comandos_Galeano.txt 
+  252  git add .
+  253  git commit -m "ADD: Historial de comandos de Galeano"
+  254  git push
+  255  exit
+  256  cd repogit
+  257  ls -l
+  258  cd TP1_AySO_Galeano_Laura/
+  259  ls -l
+  260  cd ..
+  261  pwd
+  262  ls -l
+  263  mkdir -p {materia1,materia2}/uni{1..3}
+  264  ls-l
+  265  ls -l
+  266  tree
+  267  cd repogit
+  268  cd TP1_AySO_Galeano_Laura/
+  269  rm -r materia1
+  270  ls -l
+  271  rm -r materia2
+  272  ls -l
+  273  control+ l
+  274  cd ..
+  275  cd repogit
+  276  cd TP1_AySO_Galeano_Laura
+  277  ls -l
+  278  cat README.md 
+  279  cat script_dir.sh 
+  280  cat datos_usuarios.txt
+  281  cd ..
+  282  cd repogit/
+  283  ls -l
+  284  cd ..
+  285  pwd
+  286  ls -l
+  287  cat home
+  288  cd home
+  289  pwd
+  290  cd osboxes
+  291  pwd
+  292  ls -l
+  293  tree
+  294  cd repogit/
+  295  cd TP1_AySO_Galeano_Laura/
+  296  ls -l
+  297  cat datos_usuarios.txt
+  298  cat README.md 
+  299  cat script_dir.sh 
+  300  cd ..
+  301  pwd
+  302  exit
+  303  sudo fdisk -l
+  304  sudo / dev/sdb
+  305  sudo /dev/sdb
+  306  sudo fdisk /dev/sdb
+  307  sudo kdisk -l /dev/sdb
+  308  sudo fdisk -l /dev/sdb
+  309  free
+  310  sudo mkswap /dev/sdb1
+  311  sudo swapon /dev/sdb1
+  312  free
+  313  sudo fdisk /dev/sdc
+  314  sudo wipefs -a /dev/sdc1
+  315  sudo wipefs -a /dev/sdc2
+  316  sudo wipefs -a /dev/sdb2
+  317  sudo wipefs -a /dev/sdb3
+  318  sudo wipefs -a /dev/sdb5
+  319  sudo wipefs -a /dev/sdb6
+  320  sudo apt update
+  321  sudo apt install lvm2
+  322  sudo pvcreate /dev/sdc1
+  323  sudo pvcreate /dev/sdc2
+  324  sudo pvcreate /dev/sdb2
+  325  sudo pvcreate /dev/sdb3
+  326  sudo pvcreate /dev/sdb5
+  327  sudo pvcreate /dev/sdb6
+  328  sudo pvs
+  329  sudo vgcreate vg_datos /dev/sdc1 /dev/sdb2
+  330  sudo pvs
+  331  sudo vgcreate vg_web /dev/sdc2
+  332  sudo pvs
+  333  sudo vgs
+  334  sudo lvcreate -L 1G vg_web -n lv_web1
+  335  sudo lvcreate -L 512M vg_web -n lv_web2
+  336  sudo lvcreate -L 512M vg_web -n lv_web3
+  337  sudo vgs
+  338  sudo lvs
+  339  sudo pvs
+  340  sudo fdisk -l
+  341  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web1
+  342  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web2
+  343  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web3
+  344  exit
+  345  ls -l
+  346  ls -la
+  347  ls -l .ssh/
+  348  ssh-keygen -t ed25519
+  349  y
+  350  ssh-keygen -t ed25519
+  351  ls -l
+  352  ls -l .ssh/
+  353  sudo apt update
+  354  sudo apt install ansible -y
+  355  cd .ssh
+  356  ls -l
+  357  cat authorized_keys 
+  358  cat id_ed25519.pub
+  359  cat id_ed25519.pub >> authorized_keys 
+  360  cat authorized_keys 
+  361  cd ..
+  362  pwd
+  363  ip -address
+  364  ip -a address
+  365  hostname -I
+  366  curl ifconfig.me
+  367  sudo apt  install curl
+  368  curl ifconfig.me
+  369  ssh osboxes@10.0.2.15
+  370  ssh osboxes@10.0.2.15/24
+  371  pwd
+  372  ls -l
+  373  cd repogit
+  374  git clone https://github.com/upszot/UTN-FRA_SO_Ansible.git
+  375  ls -l
+  376  cd UTN-FRA_SO_Ansible/
+  377  ls -l
+  378  cd ejemplo_01
+  379  ls -l
+  380  cat inventory 
+  381  cat playbook.yml 
+  382  ansible-playbook -i inventory playbook.yml 
+  383  cd ..
+  384  cd ejemplo_02
+  385  ls -l
+  386  cat inventory 
+  387  cat playbook.yml 
+  388  ls -l /var
+  389  ls -l /var/www
+  390  ls -l /var/www/html
+  391  cd ..
+  392  cd ejemplo_03
+  393  ls -l
+  394  cd role_ejemplo1/
+  395  ls -l
+  396  cd ..
+  397  exit
+  398  for pkg in docker.io docker-doc docker-compose docker-compose-v2 podman-docker containerd runc; do sudo apt-get remove $pkg; done
+  399  # Add Docker's official GPG key:
+  400  sudo apt-get update
+  401  sudo apt-get install ca-certificates curl
+  402  sudo install -m 0755 -d /etc/apt/keyrings
+  403  sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
+  404  sudo chmod a+r /etc/apt/keyrings/docker.asc
+  405  # Add the repository to Apt sources:
+  406  echo   "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu \
+  407    $(. /etc/os-release && echo "${UBUNTU_CODENAME:-$VERSION_CODENAME}") stable" |   sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+  408  sudo apt-get update
+  409  sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+  410  sudo docker run hello-world
+  411  sudo usermod -a -G docker $(whoami)
+  412  cat /etc/group
+  413  id
+  414  exit
+  415  id
+  416  docker ps
+  417  sudo systemctl status docker
+  418  cd regogit
+  419  ls -
+  420  ls -l
+  421  cd repogit
+  422  ls -l
+  423  git clone https://github.com/upszot/UTN-FRA_SO_Docker.git
+  424  ls -l
+  425  cd UTN-FRA_SO_Docker
+  426  ls -l
+  427  cd ejemplo0
+  428  sudo netstat -putona | grep :80
+  429  sudo netstat -putona | grep:80
+  430  sudo apt install nettools
+  431  sudo
+  432  sudo netstat -putona | grep:80
+  433  sudo netstat -putona | grep :80
+  434  cd ..
+  435  cd ejemplo1
+  436  ls -l
+  437  ls -l share/
+  438  la -l share/html/
+  439  cat share/html/index.html
+  440  cat run.sh
+  441  docker run  -d   -p 81:80 -v "$PWD"/share/html:/usr/share/nginx/html nginx
+  442  docker ps
+  443  ls -l
+  444  cd share
+  445  ls -l
+  446  cd html
+  447  ls -l
+  448  cat index.html
+  449  vim index.html
+  450  docker pull mysql:8.0.44-debian
+  451  docker image
+  452  cd ..
+  453  exit
+  454  git clone git@github.com:laurasolgaleano1-bit/TP2_galeano_laura_.git~
+  455  git clone git@github.com:laurasolgaleano1-bit/TP2_galeano_laura_.git
+  456  pwd
+  457  ls -l
+  458  cd TP2_galeano_laura_/
+  459  sudo pvs > pvs.txt
+  460  sudo vgs > vgs.txt
+  461  sudo lvs > lvs.txt
+  462  history
+  463  history > historial_lvm.txt
